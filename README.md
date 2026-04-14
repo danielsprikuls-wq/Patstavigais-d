@@ -1,0 +1,2 @@
+# Patstavigais-d
+Patstāvīgs darbs
